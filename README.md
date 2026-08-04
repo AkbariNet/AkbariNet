@@ -132,13 +132,12 @@ Quality has always been more important to me than quantity.
 ---
 ## 📊 GitHub Stats
 
-```md
+``
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkbariNet&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AkbariNet&layout=compact&theme=github_dark)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AkbariNet&theme=github-dark)
-```
 
 ---
 
