@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Mohammad Rasoul Akbari Davar**, a **20-year-old software developer** from Iran.
+I'm **Mohammad Rasoul Akbari Davar**, a **20-year-old software developer**.
 
 I've been programming with **C#** for more than **5 years**, ever since I started studying Computer Science in high school. Programming quickly became more than just a subject for me. It became something I genuinely enjoy improving every day.
 
