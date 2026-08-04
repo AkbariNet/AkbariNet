@@ -130,11 +130,11 @@ Quality has always been more important to me than quantity.
 - Better UI/UX Practices
 
 ---
-
 ## 📊 GitHub Stats
 
 > GitHub will automatically display these after creating your profile README.
 
+```md
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkbariNet&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AkbariNet&layout=compact&theme=github_dark)
