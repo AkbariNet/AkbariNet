@@ -4,7 +4,7 @@
 
 ### C# Developer • .NET MAUI Developer • MVVM Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2EA043&center=true&vCenter=true&width=650&lines=Building+Cross-Platform+Applications;C%23+Developer;.+NET+MAUI+%7C+MVVM;Clean+Code+Enthusiast;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2EA043&center=true&vCenter=true&width=650&lines=Building+Cross-Platform+Applications;C%23+Developer;.+NET+MAUI+%7C+MVVM;Clean+Code+Enthusiast;Always+Learning+Something+New;C%23+For+EVER" />
 
 <br>
 
