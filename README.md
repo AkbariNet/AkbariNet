@@ -33,14 +33,14 @@ Currently I'm studying **Computer Engineering (Associate Degree)** while continu
 
 ---
 
-## 🚀 What I Do
+##  What I Do
 
-- 💙 Build Cross-Platform Applications with **.NET MAUI**
-- 🏛️ Design applications using **MVVM Architecture**
-- ⚙️ Develop lightweight **REST APIs**
-- 🔍 Debug and solve complex software problems
-- 📚 Research new technologies and best practices
-- 🧹 Write clean, structured and maintainable code
+-  Build Cross-Platform Applications with **.NET MAUI**
+-  Design applications using **MVVM Architecture**
+-  Develop lightweight **REST APIs**
+-  Debug and solve complex software problems
+-  Research new technologies and best practices
+-  Write clean, structured and maintainable code
 
 ---
 
@@ -130,7 +130,7 @@ Quality has always been more important to me than quantity.
 - Better UI/UX Practices
 
 ---
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ``
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkbariNet&show_icons=true&theme=github_dark)
@@ -149,13 +149,11 @@ You can find me almost everywhere using the same username.
 @MrAkbariDavar
 ```
 
-📱 Telegram
+ Telegram
 
-📷 Instagram
+ Instagram
 
-🎥 YouTube
-
-💻 GitHub
+ YouTube
 
 ...and other social platforms.
 
