@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Banner.webp" alt="Banner">
+</p>
 <div align="center">
 
 # Hi there 👋 I'm Mohammad Rasoul Akbari Davar
