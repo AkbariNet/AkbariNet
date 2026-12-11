@@ -3,7 +3,7 @@
 </p>
 <div align="center">
 
-# Hi there 👋 I'm Mohammad Rasoul Akbari Davar
+# Hi there 👋 I'm Arad Akbari
 
 ### C# Developer • .NET MAUI Developer • MVVM Enthusiast
 
